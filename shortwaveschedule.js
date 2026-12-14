@@ -1,4 +1,4 @@
-// A26 Shortwave Frequecy List  October 23 2026,  1000 UTC   Day 1 = Sunday (AOKI Database converted by XPloRR at 2026-12-13 16:52 UTC)
+// A26 Shortwave Frequecy List  October 23 2026,  1000 UTC   Day 1 = Sunday (AOKI Database converted by XPloRR at 2026-12-14 18:12 UTC)
 
 var shortWaveSchedule = [
   {"freq": "40", "startTime": "0000", "endTime": "2400", "ITU": "J", "station": "Time Signal", "language": "A1B", "location": "Otakadoyama", "days": "1-7"},
